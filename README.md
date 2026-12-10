@@ -90,9 +90,10 @@ Built for `com.google.android.inputmethod.latin` (`arm64-v8a` APK):
 ## Quick Setup Tips
 
 ### 1. Enable Mic During Call
-1. Open **PixelBoard Pro Settings → Voice typing → Enable mic during call** (or **Advanced settings → Enable voice typing during call**).
-2. Tap **Step 1: Enable Accessibility Service**, open **System Settings → Accessibility**, and turn on **PixelBoard Pro Mic During Call**.
-3. Return to PixelBoard Pro and switch **Enable mic during call** **ON**.
+1. Open **PixelBoard Pro Settings → Advanced voice typing → Enable mic during call** (or **Advanced settings → Enable voice typing during call**).
+2. **Android 13+ (Required for browser-installed APKs):** Tap **Step 1 (Android 13+): Allow restricted settings** → **Open App Info** → tap **⋮ (top-right)** → **Allow restricted settings**. *(PixelBoard Pro is 100% open source on GitHub and safe & secure; Android requires this for apps downloaded outside the Play Store.)*
+3. Enable **PixelBoard Pro Mic During Call** in **System Settings → Accessibility**.
+4. Return to PixelBoard Pro and switch **Enable mic during call** **ON**.
 
 ### 2. Hide App Icon in Launcher (Android 10+)
 1. Open **PixelBoard Pro Settings → Hide icon in launcher**.

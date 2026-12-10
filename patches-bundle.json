@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
-  "created_at": "2026-12-07T09:13:00",
-  "description": "### PixelBoard Pro Patches (v1.0.0)\n\n- Unlocked Pixel-exclusive Rambler AI dictation for every Android device\n- Added Enable mic during call for both Rambler and standard voice typing\n- Added Hide icon in launcher with guided Android 10+ setup\n- Added PixelBoard Pro in-app updater and GitHub link sharing\n- Rebranded to PixelBoard Pro with green Material You icon and clean defaults",
+  "version": "1.0.1",
+  "created_at": "2026-12-10T10:55:00",
+  "description": "### PixelBoard Pro Patches (v1.0.1)\n\n- Added Android 13+ Restricted Settings guided step & App Info shortcut in Enable mic during call\n- Added Open Source & Safety notice explaining browser-installed accessibility step\n- Includes all v1.0.0 features (Rambler AI, In-Call Voice Typing, Hide Icon, In-App Updater)",
   "download_url": "https://raw.githubusercontent.com/instodia/PixelBoard-Pro/main/patches/PixelBoard.mpp",
   "signature_download_url": ""
 }
